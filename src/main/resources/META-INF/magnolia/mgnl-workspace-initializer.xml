@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE module SYSTEM "module.dtd" >
+<module>
+  <name>mgnl-workspace-initializer</name>
+  <displayName>Mgnl Workspace Initializer</displayName>
+  <description>${project.description}</description>
+  <class>com.myenterprise.MgnlWorkspaceInitializerModule</class>
+  <versionHandler>com.myenterprise.setup.MgnlWorkspaceInitializerVersionHandler</versionHandler>
+  <version>${project.version}</version>
+
+  <components>
+    <id>main</id>
+    <component>
+      <type>info.magnolia.event.EventBus</type>
+      <implementation>info.magnolia.event.SimpleEventBus</implementation>
+    </component>
+  </components>
+
+  <!-- For more information on module descriptor configuration options -->
+  <!-- https://documentation.magnolia-cms.com/display/DOCS/XML-based+module+descriptor -->
+
+  <dependencies>
+    <dependency>
+      <name>core</name>
+      <version>*</version>
+    </dependency>
+    <dependency>
+      <name>content-types</name>
+      <version>1.2.1/*</version>
+    </dependency>
+    <!--  Add other dependencies here, e.g the mte (magnolia templating essentials).
+    <dependency>
+      <name>mte</name>
+      <version>0.7/*</version>
+    </dependency>
+    -->
+  </dependencies>
+</module>

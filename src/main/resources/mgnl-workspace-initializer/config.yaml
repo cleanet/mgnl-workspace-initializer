@@ -1,0 +1,15 @@
+userroles:
+  enabled: true
+  roles:
+    role1:
+      - permissions: read # read-only, deny, read/write
+        path: /
+    role2:
+      - permissions: read/write
+        path: /config
+excludePropertiesExportCommand:
+  enabled: true
+  config:
+    extends: ../config
+    # mgnlCreated: mgnl:created
+    # ...
